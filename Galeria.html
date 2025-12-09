@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Huerto escolar — Imagenes</title>
+
+<link rel="stylesheet" href="MiEstilo.css">
+<link rel="icon" type="imagen/jpeg" href="LogoCbtis14/Cbtis14log.jpeg"/>
+</head>
+
+<body>
+
+<h1>Fotos</h1>
+
+<nav>
+<a href="index.html">Inicio</a>
+<a href="Verduras.html">Verduras</a>
+<a href="PlantasMedicinales.html">Plantas medicinales</a>
+<a href="Galeria.html">Galeria</a>
+</nav>
+
+<div class="contenido">
+
+<h2>Galería</h2>
+<p>Haz clic en la imagen para pasar a la siguiente :p</p>
+
+<h3 id="titulo-galeria">₍ᐢ. .ᐢ₎♡</h3>
+
+<img id="galeria" src="vvpm/imagen1.jpeg" alt="Galería" 
+style="width:300px; cursor:pointer; border-radius:10px;">
+
+</div>
+
+<script>
+//Lista de imágenes en la carpeta
+const galeriaDatos = [
+    { nombre: "Zanahoria", imagen: "Zanahorias.jpeg" },
+    { nombre: "Jitomate", imagen: "Jitomate.jpeg" },
+    { nombre: "Lechuga", imagen: "Lechuga.jpeg" },
+    { nombre: "Papa", imagen: "Papa.jpeg" },
+    { nombre: "Espinaca", imagen: "Espinacas.jpeg" },
+    { nombre: "Cebolla", imagen: "Cebolla.jpeg" },
+    { nombre: "Brocoli", imagen: "Brocoli.jpeg" },
+    { nombre: "Calabacitas", imagen: "Calabacitas.jpeg" },
+    { nombre: "Tomates cherry", imagen: "TomatesCherry.jpeg" },
+    { nombre: "Pimientos", imagen: "Pimientos.jpeg" },
+    { nombre: "Acelga", imagen: "Acelgas.jpeg" },
+    { nombre: "Perejil", imagen: "Perejil.jpeg" },
+    { nombre: "Manzanilla", imagen: "Manzanilla.jpeg" },
+    { nombre: "Menta", imagen: "Menta.jpeg" },
+    { nombre: "Aloe vera", imagen: "AloeVera.jpeg" },
+    { nombre: "Oregano", imagen: "imagen1.jpeg" }, 
+    { nombre: "Ruda", imagen: "Ruda.jpeg" },
+    { nombre: "Lavanda", imagen: "Lavandas.jpeg" },
+];
+
+//indice para avanzar imágenes
+let indice = 0;
+
+document.getElementById("galeria").onclick = function() {
+
+    // pasa a la siguiente imagen
+    indice++;
+    if (indice >= galeriaDatos.length) indice = 0;
+
+  
+    this.src = "vvpm/" + galeriaDatos[indice].imagen;
+
+    // cambiar texto
+    document.getElementById("titulo-galeria").textContent = galeriaDatos[indice].nombre;
+};
+</script>
+
+<footer>
+© 2025 | Página creada por Rayon Sánchez, Hernández Zequeida, Santiago Cruz
+<p>Centro de Bachillerato Tecnologico y Industrial de Servicios No.14</p>
+</footer>
+
+</body>
+</html>
